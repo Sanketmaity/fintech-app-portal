@@ -1,4 +1,4 @@
-# 💳 Fintech App
+# 💳 Fintech App Portal
 
 A full-stack financial technology application built with **React**, **Spring Boot**, and **MySQL**.  
 This project provides subscriber management, analytics dashboards, and secure backend APIs for fintech operations.
@@ -34,7 +34,7 @@ This project provides subscriber management, analytics dashboards, and secure ba
 ## 📁 Project Structure
 
 ```text
-fintech_app/
+fintech-app-portal/
 ├── backend/
 │   ├── src/main/java/com/example/fintech/...
 │   ├── src/main/resources/application.properties
