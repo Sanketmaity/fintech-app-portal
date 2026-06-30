@@ -5,9 +5,3 @@ frontend/node_modules/
 # Caches
 .cache/
 frontend/.cache/
-
-# Build outputs
-dist/
-build/
-
-.idea/
