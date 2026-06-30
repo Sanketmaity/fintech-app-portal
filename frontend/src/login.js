@@ -15,12 +15,6 @@ export default function Login({ onLogin }) {
     setErr(null);
     setLoading(true);
     try {
-      // --- Simulate API call for demonstration ---
-      console.log("Logging in with:", username, password);
-      await new Promise(resolve => setTimeout(resolve, 1000)); // Fake delay
-      // -------------------------------------------
-
-      /* UNCOMMENT THIS WHEN READY TO CONNECT TO REAL BACKEND
       const res = await fetch('http://localhost:8080/auth/login', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
@@ -31,17 +25,13 @@ export default function Login({ onLogin }) {
         let text = 'Login failed';
         try {
           const j = await res.json();
-          text = j.error || text;
+          text = j.error || j.message || text;
         } catch (_) {}
         throw new Error(text);
       }
+
       const j = await res.json();
       onLogin && onLogin(j.token, j.username);
-      */
-
-      // Mock successful login for now
-      onLogin && onLogin("dummy-token", username);
-
     } catch (e) {
       setErr(e.message || 'Could not connect to backend');
     } finally {
