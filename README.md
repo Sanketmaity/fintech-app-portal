@@ -1,4 +1,4 @@
-# 💳 Fintech App Portal
+# 💳 Fintech App Portal created by Sanket
 
 A full-stack financial technology application built with **React**, **Spring Boot**, and **MySQL**.  
 This project provides subscriber management, analytics dashboards, and secure backend APIs for fintech operations.
@@ -88,8 +88,19 @@ Start development server:
 npm run dev
 ```
 Frontend will run at:
-👉 http://localhost:5173
-
+👉 http://localhost:3000
+<br>
+<br>
+👉 Authentication:
+<br>
+user: 
+```bash
+admin
+```
+pass:
+```bash
+admin
+```
 🛡️ API Endpoints
 Subscribers
 Method	Endpoint	Description
